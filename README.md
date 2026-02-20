@@ -12,7 +12,8 @@ Clone instructions (Windows)
 
 Command Prompt
 
-1. Open Command Prompt (Press `Win+R`, type `cmd`, press Enter).
+1. Open Command Prompt (Press `Win+R`, type `cmd`, press Enter) OR click on Start button and search for command prompt, and open.
+
 2. Navigate to your Desktop:
 
    `cd Desktop`
